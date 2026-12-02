@@ -27,9 +27,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a Professional/Industry Fellow in the Data Science Institute at University of Technology Sydney (UTS), primarily working with Dr Bin Liang, and also with Prof. Zhiyong Wang at University of Sydney. My research is currently focussed on: Remote Sensing & Earth Observation for Tree Canopy Detection (Carbon sequestration & environmental monitoring); World Models for Remote Sensing; and Transformer-based Time Series Anomaly Detection architectures.
-
-My professional background is in software engineering and product in the AI space - most recently as Chief Product Officer at Sydney-based [Lumachain](https://lumachain.io), developing an end-to-end Computer Vision AI platform for global blue chip food and beverage clients.
+I am an Industry/Professional Fellow in the Data Science Institute at University of Technology Sydney (UTS) currently working in research groups at both UTS with Dr Bin Liang, and the University of Sydney with Prof. Zhiyong Wang. I hold a Bachelor's degree in Mathematics and Philosophy from King's College London (2016), and have worked in industry as a software engineer and product leader, most recently as Chief Product Officer at Sydney-based [Lumachain](https://lumachain.io), developing an end-to-end Computer Vision AI platform for global blue chip food and beverage clients. My research interests include remote sensing, deep learning, and world models, with applications in ecology and agriculture.
 
 ## news
 
@@ -43,10 +41,9 @@ My professional background is in software engineering and product in the AI spac
 
 ## research interests
 
-Currently focussed on: 
-- Remote Sensing & Computer Vision: vision foundation models, weakly-supervised instance segmentation, ViTs, multimodal & hyperspectral
-- World models for the environment: dynamical land surface models, digital twins
-- Neuro-AI: noisy dynamical systems, loss functions, very interested in unguided emergent behaviour
+- Remote Sensing & Earth Observation: vision foundation models; weakly-supervised instance segmentation; ViTs; multimodal & hyperspectral; AgriAI
+- World models: environmental, ecology, & land surface models; digital twins
+- Neuro-AI: spiking neural networks, noisy dynamical systems
 
 ## papers
 
