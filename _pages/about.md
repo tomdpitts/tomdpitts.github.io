@@ -27,7 +27,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am an Industry/Professional Fellow in the Data Science Institute at University of Technology Sydney (UTS) currently working in research groups at both UTS with Dr Bin Liang, and the University of Sydney with Prof. Zhiyong Wang. I hold a Bachelor's degree in Mathematics and Philosophy from King's College London (2016), and have worked in industry as a software engineer and product leader, most recently as Chief Product Officer at Sydney-based [Lumachain](https://lumachain.io), developing an end-to-end Computer Vision AI platform for global blue chip food and beverage clients. My research interests include remote sensing, deep learning, and world models, with applications in ecology and agriculture.
+I am an Industry/Professional Fellow in the Data Science Institute at University of Technology Sydney (UTS) currently working in research groups at both UTS with Dr Bin Liang, and the University of Sydney with Prof. Zhiyong Wang. I hold a Bachelor's degree in Mathematics and Philosophy from King's College London (2016), and have worked in industry as a software engineer and product leader, most recently as Chief Product Officer at Sydney-based [Lumachain](https://lumachain.io), developing an end-to-end Computer Vision AI platform for global blue chip food and beverage clients. My research interests include remote sensing, deep learning, and world models, with applications in ecology, climate and agriculture.
 
 ## news
 
@@ -41,8 +41,8 @@ I am an Industry/Professional Fellow in the Data Science Institute at University
 
 ## research interests
 
-- Remote Sensing & Earth Observation: vision foundation models; weakly-supervised instance segmentation; ViTs; multimodal & hyperspectral; AgriAI
-- World models: environmental, ecology, & land surface models; digital twins
+- Remote Sensing & Earth Observation: vision foundation models; weakly-supervised instance segmentation; ViTs; multimodal & hyperspectral; ecology; climate & carbon accounting;
+- World models: agriculture & land surface models; digital twins
 - Neuro-AI: spiking neural networks, noisy dynamical systems
 
 ## papers
