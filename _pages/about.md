@@ -36,7 +36,7 @@ I am an Industry/Professional Fellow in the Data Science Institute at University
 - 06/2026 - Honorary appointment as Industry/Professional Fellow at the University of Technology Sydney (Data Science Institute)
 - 04/2026 - completed Stanford module XCS236 - Deep Generative Models
 - 01/2026 - paper preprint [A Survey of Large Language Models for Time Series Anomaly Detection](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6033215) available on SSRN 
-- 01/2026 - qualified as NVIDIA Certified Associate: AI Infrastructure and Operations
+- 01/2026 - NVIDIA Certified Associate: AI Infrastructure and Operations
 - 12/2025 - invited to Session Chair at [17th Asian Conference on Machine Learning (ACML)](https://www.acml-conf.org/2025/) on 09-12 December 2025, Taipei.
 
 ## research interests
