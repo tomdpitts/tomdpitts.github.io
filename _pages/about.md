@@ -35,7 +35,7 @@ I am an Industry/Professional Fellow in the Data Science Institute at University
 - 09/2026 - paper preprint [Latent Commonality Expectation-Maximisation for Box-supervised Tree Crown Instance Segmentation](https://arxiv.org/pdf/2609.26549) available on ArXiv
 - 06/2026 - Honorary appointment as Industry/Professional Fellow at the University of Technology Sydney (Data Science Institute)
 - 04/2026 - completed Stanford module XCS236 - Deep Generative Models
-- 01/2026 - paper preprint [A Survey of Large Language Models for Time Series Anomaly Detection](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6033215) available on SSRN 
+- 01/2026 - paper preprint [A Survey of Large Language Models for Time Series Anomaly Detection](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6033215) available on SSRN
 - 01/2026 - NVIDIA Certified Associate: AI Infrastructure and Operations
 - 12/2025 - invited to Session Chair at [17th Asian Conference on Machine Learning (ACML)](https://www.acml-conf.org/2025/) on 09-12 December 2025, Taipei.
 
@@ -49,12 +49,12 @@ I am an Industry/Professional Fellow in the Data Science Institute at University
 
 **[Black–Scholes for the Land: Modelling Savannah Response to Rain as a Dynamic World Model](https://arxiv.org/abs/2610.03744v1)**  
 Thomas Pitts
-*arXiv Preprint*, Sep 2026
+_arXiv Preprint_, Sep 2026
 
 **[Latent Commonality Expectation-Maximisation for Box-supervised Tree Crown Instance Segmentation](https://arxiv.org/pdf/2609.26549)**  
 Thomas Pitts, Kunqi Li, Bin Liang  
-*arXiv Preprint*, Sep 2026
+_arXiv Preprint_, Sep 2026
 
 **[A Survey of Large Language Models for Time Series Anomaly Detection: Methods, Challenges, and Future Directions](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6033215)**  
 Kunqi Li, Thomas Pitts, Bin Liang, Chenya Huang, Yuxi Lu  
-*SSRN Preprint*, Jan 2026
+_SSRN Preprint_, Jan 2026

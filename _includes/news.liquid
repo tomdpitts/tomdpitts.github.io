@@ -17,9 +17,11 @@
 
         {% for item in news limit: news_limit %}
           <tr class="news-row">
-            {% comment %} <th scope="row" style="width: 20%">
-              {{ item.date | date: '%b %d, %Y' }}
-            </th> {% endcomment %}
+            {% comment %}
+              <th scope="row" style="width: 20%">
+                {{ item.date | date: '%b %d, %Y' }}
+              </th>
+            {% endcomment %}
             <td>
               <div class="news-entry">
                 {% if item.logo %}
