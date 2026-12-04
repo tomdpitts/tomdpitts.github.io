@@ -41,7 +41,7 @@ I am an Industry/Professional Fellow in the Data Science Institute at University
 
 ## research interests
 
-- Remote Sensing & Earth Observation: vision foundation models; weakly-supervised instance segmentation; ViTs; multimodal & hyperspectral; ecology; climate & carbon accounting;
+- Remote Sensing & Earth Observation: geospatial data, vision foundation models; weakly-supervised instance segmentation; ViTs; multimodal & hyperspectral; ecology; climate & carbon accounting;
 - World models: agriculture & land surface models; digital twins
 - Neuro-AI: spiking neural networks, noisy dynamical systems
 
