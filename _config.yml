@@ -2,18 +2,18 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-title: Tom Pitts # the website title (if blank, full name will be used instead)
-first_name: Tom
+title: Thomas Pitts # the website title (if blank, full name will be used instead)
+first_name: Thomas
 middle_name:
 last_name: Pitts
 contact_note: >
 
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Tom Pitts's personal website
+  Thomas Pitts's personal website
 footer_text: >
 
 
-keywords: Tom Pitts, AI, machine learning, time series, Lumachain, research
+keywords: Thomas Pitts, Tom Pitts, AI, machine learning, time series, Lumachain, research
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🌏️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 

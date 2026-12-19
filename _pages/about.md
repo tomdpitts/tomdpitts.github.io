@@ -31,8 +31,7 @@ I am an Industry/Professional Fellow in the Data Science Institute at University
 
 ## news
 
-- 12/2026 - paper [Black-Scholes for the land: modelling savannah response to rain as a dynamic world model](https://arxiv.org/abs/2610.03744v1) accepted (oral) at the AAAI 2027 AgriAI Workshop
-- 09/2026 - paper preprint [Black-Scholes for the land: modelling savannah response to rain as a dynamic world model](https://arxiv.org/abs/2610.03744v1)
+- 12/2026 - paper [Black-Scholes for the Land: Modelling Weather-Adjusted Rangeland Response as an Invertible Transition-Density World Model](https://arxiv.org/abs/2610.03744) accepted (oral) at the AAAI 2027 AgriAI Workshop
 - 09/2026 - paper preprint [Latent Commonality Expectation-Maximisation for Box-supervised Tree Crown Instance Segmentation](https://arxiv.org/pdf/2609.26549) available on ArXiv
 - 06/2026 - Honorary appointment as Industry/Professional Fellow at the University of Technology Sydney (Data Science Institute)
 - 04/2026 - completed Stanford module XCS236 - Deep Generative Models
@@ -48,7 +47,7 @@ I am an Industry/Professional Fellow in the Data Science Institute at University
 
 ## papers
 
-**[Black–Scholes for the Land: Modelling Savannah Response to Rain as a Dynamic World Model](https://arxiv.org/abs/2610.03744v1)**  
+**[Black-Scholes for the Land: Modelling Weather-Adjusted Rangeland Response as an Invertible Transition-Density World Model](https://arxiv.org/abs/2610.03744)**  
 Thomas Pitts  
 _AAAI 2027 AgriAI Workshop_ (Oral)
 
