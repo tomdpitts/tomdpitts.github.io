@@ -31,6 +31,7 @@ I am an Industry/Professional Fellow in the Data Science Institute at University
 
 ## news
 
+- 12/2026 - paper [Black-Scholes for the land: modelling savannah response to rain as a dynamic world model](https://arxiv.org/abs/2610.03744v1) accepted (oral) at the AAAI 2027 AgriAI Workshop
 - 09/2026 - paper preprint [Black-Scholes for the land: modelling savannah response to rain as a dynamic world model](https://arxiv.org/abs/2610.03744v1)
 - 09/2026 - paper preprint [Latent Commonality Expectation-Maximisation for Box-supervised Tree Crown Instance Segmentation](https://arxiv.org/pdf/2609.26549) available on ArXiv
 - 06/2026 - Honorary appointment as Industry/Professional Fellow at the University of Technology Sydney (Data Science Institute)
@@ -48,12 +49,12 @@ I am an Industry/Professional Fellow in the Data Science Institute at University
 ## papers
 
 **[Black–Scholes for the Land: Modelling Savannah Response to Rain as a Dynamic World Model](https://arxiv.org/abs/2610.03744v1)**  
-Thomas Pitts
-_arXiv Preprint_, Sep 2026
+Thomas Pitts  
+_AAAI 2027 AgriAI Workshop_ (Oral)
 
 **[Latent Commonality Expectation-Maximisation for Box-supervised Tree Crown Instance Segmentation](https://arxiv.org/pdf/2609.26549)**  
 Thomas Pitts, Kunqi Li, Bin Liang  
-_arXiv Preprint_, Sep 2026
+_arXiv Preprint_, Sep 2026. In revision at _Remote Sensing_ (MDPI)
 
 **[A Survey of Large Language Models for Time Series Anomaly Detection: Methods, Challenges, and Future Directions](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6033215)**  
 Kunqi Li, Thomas Pitts, Bin Liang, Chenya Huang, Yuxi Lu  
