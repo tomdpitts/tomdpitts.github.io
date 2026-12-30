@@ -31,7 +31,7 @@ I am an Industry/Professional Fellow in the Data Science Institute at University
 
 ## news
 
-- 12/2026 - paper [Black-Scholes for the Land: Modelling Weather-Adjusted Rangeland Response as an Invertible Transition-Density World Model](https://arxiv.org/abs/2610.03744) accepted (oral) at the AAAI 2027 AgriAI Workshop
+- 12/2026 - paper [Black-Scholes for the Land: Modelling Weather-Adjusted Rangeland Response as an Invertible Transition-Density World Model](https://arxiv.org/abs/2610.03744) accepted for oral presentation at the AAAI 2027 AgriAI Workshop
 - 09/2026 - paper preprint [Latent Commonality Expectation-Maximisation for Box-supervised Tree Crown Instance Segmentation](https://arxiv.org/pdf/2609.26549) available on ArXiv
 - 06/2026 - Honorary appointment as Industry/Professional Fellow at the University of Technology Sydney (Data Science Institute)
 - 04/2026 - completed Stanford module XCS236 - Deep Generative Models
