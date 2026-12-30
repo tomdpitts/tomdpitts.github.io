@@ -6,4 +6,4 @@ related_posts: false
 logo: /assets/img/logos/UTS.png
 ---
 
-Professional/Industry Fellow, UTS Data Science Institute
+Industry/Professional Fellow, UTS Data Science Institute

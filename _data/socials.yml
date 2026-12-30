@@ -11,6 +11,9 @@
 # dblp_url: # your DBLP profile url
 # discord_id: # your discord id (18-digit unique numerical identifier)
 email: tom.d.pitts@gmail.com # your email address
+cv_pdf: /assets/pdf/Thomas_Pitts_CV.pdf # CV link (custom case added in _includes/social.liquid)
+# scholar_userid: TODO # your Google Scholar ID (the user=... part of your profile URL)
+# orcid_id: TODO # your ORCID iD, e.g. 0000-0000-0000-0000
 # facebook_id: # your facebook id
 # flickr_id: # your flickr id
 github_username: tomdpitts # your GitHub user name
@@ -27,14 +30,12 @@ github_username: tomdpitts # your GitHub user name
 linkedin_username: tomdpitts
 # mastodon_username: # your mastodon instance+username in the format instance.tld/@username
 # medium_username: # your Medium username
-# orcid_id: # your ORCID ID
 # osf_id: # your OSF ID
 # pinterest_id: # your pinterest id
 # publons_id: # your ID on Publons
 # quora_username: # your Quora username
 # research_gate_profile: # your profile on ResearchGate
 # rss_icon: true # comment this line to hide the RSS icon
-# scholar_userid: qc6CJjYAAAAJ # your Google Scholar ID
 # scopus_id: # your profile on Scopus
 # semanticscholar_id: # your Semantic Scholar ID
 # spotify_id: # your spotify id

@@ -9,11 +9,12 @@ last_name: Pitts
 contact_note: >
 
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Thomas Pitts's personal website
+  Thomas Pitts: machine learning researcher working on computer vision, world models and Earth observation
+  for ecology, climate and agriculture. Industry/Professional Fellow, UTS Data Science Institute.
 footer_text: >
 
 
-keywords: Thomas Pitts, Tom Pitts, AI, machine learning, time series, Lumachain, research
+keywords: Thomas Pitts, Tom Pitts, machine learning, computer vision, world models, remote sensing, Earth observation, tree crown segmentation, weakly-supervised learning, agriculture, ecology, climate, UTS, Lumachain
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: favicon.svg # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -62,9 +63,9 @@ max_width: 930px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
-serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
+serve_schema_org: true # Include Schema.org in the HTML head
+og_image: https://tomdpitts.github.io/assets/img/tom.JPG # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
@@ -266,8 +267,8 @@ display_categories: ["external-services"] # these categories will be displayed o
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Einstein]
-  first_name: [Albert, A.]
+  last_name: [Pitts]
+  first_name: [Thomas, T.]
 
   style: apa
   locale: en
@@ -326,7 +327,7 @@ filtered_bibtex_keywords:
   ]
 
 # Maximum number of authors to be shown for each publication (more authors are visible on click)
-max_author_limit: 3 # leave blank to always show all authors
+max_author_limit: # leave blank to always show all authors
 more_authors_animation_delay: 10 # more authors are revealed on click using animation; smaller delay means faster animation
 
 # Enables publication thumbnails. If disabled, none of the publications will display thumbnails, even if specified in the bib entry.

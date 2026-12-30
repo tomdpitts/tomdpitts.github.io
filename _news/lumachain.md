@@ -7,4 +7,4 @@ related_posts: false
 logo: /assets/img/logos/luma.png
 ---
 
-CPO at Forbes Cloud 100 AI Startup <a href="https://lumachain.io">Lumachain</a>, alongside Chief AI Officer Dr Zongjian Zhang
+Chief Product Officer at Forbes Cloud 100 AI startup <a href="https://lumachain.io">Lumachain</a>, working alongside Chief AI Officer Dr Zongjian Zhang

@@ -27,34 +27,34 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am an Industry/Professional Fellow in the Data Science Institute at University of Technology Sydney (UTS) currently working in research groups at both UTS with Dr Bin Liang, and the University of Sydney with Prof. Zhiyong Wang. I hold a Bachelor's degree in Mathematics and Philosophy from King's College London (2016), and have worked in industry as a software engineer and product leader, most recently as Chief Product Officer at Sydney-based [Lumachain](https://lumachain.io), developing an end-to-end Computer Vision AI platform for global blue chip food and beverage clients. My research interests include remote sensing, deep learning, and world models, with applications in ecology, climate and agriculture.
+I'm a machine learning researcher working across **computer vision**, **world models** and **Earth observation**. My current work focuses on two linked problems: _perceiving_ land systems from remote sensing imagery with minimal supervision (e.g. [box-supervised tree crown instance segmentation](https://arxiv.org/abs/2609.26549)), and _modelling their dynamics_ under weather and climate (e.g. an [invertible world model of rangeland response to rainfall and evaporative demand](https://arxiv.org/abs/2610.03744)). The applications are in ecology, carbon accounting and agriculture.
+
+I'm an Industry/Professional Fellow in the Data Science Institute at the University of Technology Sydney (UTS), working in research groups with Dr Bin Liang (UTS) and Prof. Zhiyong Wang (University of Sydney). Before moving into research I worked at Sydney-based AI company [Lumachain](https://lumachain.io), first as a software engineer building global tracking and data-driven systems, then as Chief Product Officer, responsible for the full product portfolio. That included Lumachain's core product: an end-to-end computer vision platform for the production plants of global blue-chip food and beverage companies. I hold a Bachelor's degree in Mathematics and Philosophy from King's College London (First-class Honours).
+
+[CV (PDF)](/assets/pdf/Thomas_Pitts_CV.pdf)
 
 ## news
 
-- 12/2026 - paper [Black-Scholes for the Land: Modelling Weather-Adjusted Rangeland Response as an Invertible Transition-Density World Model](https://arxiv.org/abs/2610.03744) accepted for oral presentation at the AAAI 2027 AgriAI Workshop
-- 09/2026 - paper preprint [Latent Commonality Expectation-Maximisation for Box-supervised Tree Crown Instance Segmentation](https://arxiv.org/pdf/2609.26549) available on ArXiv
-- 06/2026 - Honorary appointment as Industry/Professional Fellow at the University of Technology Sydney (Data Science Institute)
+- 12/2026 - [Black-Scholes for the Land](https://arxiv.org/abs/2610.03744) accepted for oral presentation at the AAAI 2027 AgriAI Workshop
+- 09/2026 - preprint [LACE: box-supervised tree crown instance segmentation](https://arxiv.org/abs/2609.26549) available on arXiv
+- 06/2026 - honorary appointment as Industry/Professional Fellow at the University of Technology Sydney (Data Science Institute)
 - 04/2026 - completed Stanford module XCS236 - Deep Generative Models
-- 01/2026 - paper preprint [A Survey of Large Language Models for Time Series Anomaly Detection](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6033215) available on SSRN
-- 01/2026 - NVIDIA Certified Associate: AI Infrastructure and Operations
-- 12/2025 - invited to Session Chair at [17th Asian Conference on Machine Learning (ACML)](https://www.acml-conf.org/2025/) on 09-12 December 2025, Taipei.
+- 01/2026 - survey preprint [Large Language Models for Time Series Anomaly Detection](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6033215) available on SSRN
+- 01/2026 - NVIDIA-Certified Associate: AI Infrastructure and Operations
+- 12/2025 - Session Chair, [17th Asian Conference on Machine Learning (ACML 2025)](https://www.acml-conf.org/2025/), Taipei
 
 ## research interests
 
-- Remote Sensing & Earth Observation: geospatial data, vision foundation models; weakly-supervised instance segmentation; ViTs; multimodal & hyperspectral; ecology; climate & carbon accounting;
-- World models: agriculture & land surface models; digital twins
-- Neuro-AI: spiking neural networks, noisy dynamical systems
+- **Computer vision & Earth observation**: weakly-supervised instance segmentation; vision foundation models and ViTs; multispectral & hyperspectral imagery
+- **World models & dynamical systems**: generative and transition-density models; counterfactuals and sensitivity analysis; time series; land surface models and digital twins
+- **Applications**: ecology, climate & carbon accounting, agriculture
+- **Also**: neuro-inspired AI, including spiking neural networks and noisy dynamical systems
 
 ## papers
 
-**[Black-Scholes for the Land: Modelling Weather-Adjusted Rangeland Response as an Invertible Transition-Density World Model](https://arxiv.org/abs/2610.03744)**  
-Thomas Pitts  
-_AAAI 2027 AgriAI Workshop_ (Oral)
+{% include selected_papers.liquid %}
 
-**[Latent Commonality Expectation-Maximisation for Box-supervised Tree Crown Instance Segmentation](https://arxiv.org/pdf/2609.26549)**  
-Thomas Pitts, Kunqi Li, Bin Liang  
-_arXiv Preprint_, Sep 2026. In revision at _Remote Sensing_ (MDPI)
+## service
 
-**[A Survey of Large Language Models for Time Series Anomaly Detection: Methods, Challenges, and Future Directions](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6033215)**  
-Kunqi Li, Thomas Pitts, Bin Liang, Chenya Huang, Yuxi Lu  
-_SSRN Preprint_, Jan 2026
+- Session Chair, 17th Asian Conference on Machine Learning (ACML 2025)
+- Reviewer, AAAI 2027 Workshop on AI in Agriculture (AgriAI)
