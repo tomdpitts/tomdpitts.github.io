@@ -9,12 +9,12 @@ last_name: Pitts
 contact_note: >
 
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Thomas Pitts: machine learning researcher working on computer vision, world models and Earth observation
-  for ecology, climate and agriculture. Industry/Professional Fellow, UTS Data Science Institute.
+  Thomas Pitts: AI researcher at the UTS Data Science Institute, working on geospatial AI: world models and
+  weakly supervised learning for remote sensing, with applications in ecology, climate and agriculture.
 footer_text: >
 
 
-keywords: Thomas Pitts, Tom Pitts, machine learning, computer vision, world models, remote sensing, Earth observation, tree crown segmentation, weakly-supervised learning, agriculture, ecology, climate, UTS, Lumachain
+keywords: Thomas Pitts, Tom Pitts, geospatial AI, machine learning, computer vision, world models, remote sensing, Earth observation, tree crown segmentation, weakly-supervised learning, agriculture, ecology, climate, UTS, Lumachain
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: favicon.svg # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 

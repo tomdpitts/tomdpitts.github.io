@@ -12,8 +12,8 @@
 # discord_id: # your discord id (18-digit unique numerical identifier)
 email: tom.d.pitts@gmail.com # your email address
 cv_pdf: /assets/pdf/Thomas_Pitts_CV.pdf # CV link (custom case added in _includes/social.liquid)
-# scholar_userid: TODO # your Google Scholar ID (the user=... part of your profile URL)
-# orcid_id: TODO # your ORCID iD, e.g. 0000-0000-0000-0000
+scholar_userid: 5Cy1K9cAAAAJ # your Google Scholar ID
+orcid_id: 0009-0000-8884-2381 # your ORCID iD
 # facebook_id: # your facebook id
 # flickr_id: # your flickr id
 github_username: tomdpitts # your GitHub user name
